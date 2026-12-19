@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог оборудования</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Каталог оборудования</h1>
+    <label>Категория:</label>
+    <select id="category">
+        <option value="Все категории">Все категории</option>
+        <option value="Видео">Видео</option>
+        <option value="Звук">Звук</option>
+        <option value="Свет">Свет</option>
+    </select>
+    <label>
+        <input type="checkbox" id="available"> Только в наличии</label>
+    <div id="catalog"></div>
+    <button id="show-names">Показать названия</button>
+    <p id="names"></p>
+    <h3>Поиск по инвентарному коду</h3>
+    <input type="text" id="code" placeholder="Введите код">
+    <button id="search">Найти</button>
+      <p id="result"></p>
+    <script src="script.js"></script>
+</body>
+
+</html>

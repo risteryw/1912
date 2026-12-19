@@ -1,0 +1,33 @@
+body {
+    background: #fcd4e8;
+    padding: 20px;
+}
+
+h1 {
+    color: #000000;
+}
+
+.item {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+button {
+    background: #949494;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: #919191;
+}
+
+.status {
+    color: green;
+}
+
+.given {
+    color: red;
+}
